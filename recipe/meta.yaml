@@ -3,7 +3,7 @@
 
 package:
   name: r-bibtex
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: d47f32be40d05fb7d8ce7920053fe08178ceadf5ce909747d173d77a4d8bab69
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
